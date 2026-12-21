@@ -5,6 +5,7 @@ Short notes and tips by [Ivan Dmytrenko](https://github.com/dmitrenkoivan). I co
 ## Log
 
 - `2026-12-20` — Started my Digital Garden / TIL repository.
+- `2026-12-21` — [PHP 5.6 → 8.1 migration checklist (what can crash)](./php-5-6-to-8-1-checklist.md).
 
 ---
 
