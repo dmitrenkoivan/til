@@ -13,6 +13,7 @@ Key breaking changes when running legacy PHP 5.6 code on PHP 8.1:
   - `count($val)` on `null`, `string`, or `int` throws `TypeError` (check `is_array($val)` first).
   - Passing `null` to built-ins (`strlen($x)`, `trim($x)`, `htmlspecialchars($x)`) is deprecated in 8.1 -> cast `(string)$x` or guard with `isset()`.
   - `[]` / `{}`: curly-brace offset syntax (`$s{0}`) is a fatal syntax error -> use `$s[0]`.
+  - Unquoted array keys (`$arr[key]` instead of `$arr['key']`) throw a fatal `Error: Undefined constant` in 8.0+ (was only a `Notice` in 5.6) -> always quote string keys with `'...'`.
   - Undefined array keys / variables emit `Warning` (8.0+) instead of `Notice`.
   - Implicit float-to-int key/index conversion (`$arr[1.5]`) is deprecated in 8.1.
 - **OOP & Constructors:**
