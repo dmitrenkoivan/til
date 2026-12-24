@@ -8,6 +8,7 @@ Short notes and tips by [Ivan Dmytrenko](https://github.com/dmitrenkoivan). I co
 - `2026-12-21` — [PHP 5.6 → 8.1 migration checklist (what can crash)](./php-5-6-to-8-1-checklist.md).
 - `2026-12-22` — PHP 8.0+ throws a fatal `Error` on unquoted array keys (`$arr[key]` vs `$arr['key']`).
 - `2026-12-23` — Check `)`, `]`, `}` placement strictly when migrating PHP 5.6 → 8.1 (`ParseError`).
+- `2026-12-24` — An extra space in a crontab line can break or crash your cron job.
 
 ---
 
