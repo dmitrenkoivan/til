@@ -12,6 +12,7 @@ Short notes and tips by [Ivan Dmytrenko](https://github.com/dmitrenkoivan). I co
 - `2026-12-24` — Joining tables without a strong, unique key/constraint easily produces bad or duplicated data.
 - `2026-12-25` — PHP 8.5+: check everything thoroughly — code that worked in previous PHP versions may break or deprecate.
 - `2026-12-26` — Always do a fool's-check (sanity check) on inputs, assumptions, and outputs.
+- `2026-12-28` — Write documentation early — you can forget your own script's functions in just one month.
 
 ---
 
